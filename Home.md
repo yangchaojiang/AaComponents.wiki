@@ -21,27 +21,29 @@ Fragment都继承于
 [`AacDataFragment`](https://github.com/Jude95/Beam/wiki/BeamList)  
 [`AacListFragment`](https://github.com/Jude95/Beam/wiki/BeamData) 
 [`AacCustomListFragment`](https://github.com/Jude95/Beam/wiki/BeamData)
+
 中的一个。  
-Service都继承于  
+
+Service都继承于   
 [`AacService`](AaComponents/AacModule/src/main/java/com/aac/module/ui/AacFragment.java)    
  
 
-ActvityPresenter都继承于
+ActvityPresenter都继承于  
 [`AacPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacDataAPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacListPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacCustomALPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 
-FragmentPresenter都继承于
+FragmentPresenter都继承于  
 [`AacFragmentPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacDataFPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacListFragmentPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacCustomFLPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 
-ServicePresenter都继承于
+ServicePresenter都继承于  
 [`AacServicePresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
  
-ViewModel都继承于
+ViewModel都继承于  
 [`AacViewModel`](https://github.com/Jude95/Beam/wiki/Model)  
 [`AacAndroidViewModel`](https://github.com/Jude95/Beam/wiki/Model)
 
