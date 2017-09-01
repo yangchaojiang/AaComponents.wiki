@@ -1,0 +1,8 @@
+Welcome to the AaComponents wiki!
+AaComponents是一套基于ndroid Architecture Components 组件模式的快速开发框架。定义了一套开发规范。
+并提供了基于这套规范的Activity，Fragment，Presenter，ViewModel等父类及控件和API等，完成APP开发过程中大量繁琐工作。
+主要包含3部分：
+ui — Presenter与View层的双向注入。管理了Activity与Presenter的引用关系。让Presenter来控制Activity的显示。
+expansion — 包含了对ui层的一系列拓展功能。并提供了数据展示及数据列表展示的开发模版。
+Presenter 监听Activity 证明周期，Activity销毁时Presenter和ViewModel和ViewModel 自动解除关联
+ViewModel— 数据层,放数源
