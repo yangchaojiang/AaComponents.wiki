@@ -1,0 +1,1 @@
+![](http://yangchaojiang.cn/img/lifecycle-states.png)
