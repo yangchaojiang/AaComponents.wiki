@@ -8,7 +8,7 @@ model — 数据层，在APP启动时初始化所有model，并提供一个处�
 
 ##使用  
 
-在你的自定义Application中加入 `Beam.init(this);`  
+ 
 让你的Activity都继承于  
 [`AacActivity`](AaComponents/AacModule/src/main/java/com/aac/module/ui/AacActivity.java)  
 [`AacDataActivity`](https://github.com/Jude95/Beam/wiki/BeamBaseActivity)  
