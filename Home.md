@@ -13,14 +13,14 @@ model — 数据层，在APP启动时初始化所有model，并提供一个处�
 [`AacActivity`](AaComponents/AacModule/src/main/java/com/aac/module/ui/AacActivity.java)  
 [`AacDataActivity`](https://github.com/Jude95/Beam/wiki/BeamBaseActivity)  
 [`AacListActivity`](https://github.com/Jude95/Beam/wiki/BeamList)  
-[`AacCustomListActivity`](https://github.com/Jude95/Beam/wiki/BeamData)  
+
   
 
 Fragment都继承于  
 [`AacFragment`](AaComponents/AacModule/src/main/java/com/aac/module/ui/AacFragment.java)    
 [`AacDataFragment`](https://github.com/Jude95/Beam/wiki/BeamList)  
 [`AacListFragment`](https://github.com/Jude95/Beam/wiki/BeamData)  
-[`AacCustomListFragment`](https://github.com/Jude95/Beam/wiki/BeamData)  
+
 中的一个。  
 
 Service都继承于   
@@ -31,13 +31,13 @@ ActvityPresenter都继承于
 [`AacPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacDataAPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacListPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
-[`AacCustomALPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
+
 
 FragmentPresenter都继承于  
 [`AacFragmentPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacDataFPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
 [`AacListFragmentPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
-[`AacCustomFLPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
+
 
 ServicePresenter都继承于  
 [`AacServicePresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
