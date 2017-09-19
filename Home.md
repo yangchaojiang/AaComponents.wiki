@@ -28,23 +28,23 @@ Service都继承于
  
 
 ActvityPresenter都继承于  
-[`AacPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
-[`AacDataAPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
-[`AacListPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
+[`AacPresenter`]()  
+[`AacDataAPresenter`]()  
+[`AacListPresenter`]()  
 
 
 FragmentPresenter都继承于  
-[`AacFragmentPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
-[`AacDataFPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
-[`AacListFragmentPresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
+[`AacFragmentPresenter`]()  
+[`AacDataFPresenter`]()  
+[`AacListFragmentPresenter`]()  
 
 
 ServicePresenter都继承于  
-[`AacServicePresenter`](https://github.com/Jude95/Beam/wiki/Presenter)  
+[`AacServicePresenter`]()  
  
 ViewModel都继承于  
-[`AacViewModel`](https://github.com/Jude95/Beam/wiki/Model)  
-[`AacAndroidViewModel`](https://github.com/Jude95/Beam/wiki/Model)
+[`AacViewModel`]()  
+[`AacAndroidViewModel`]()
 
 ##重复依赖
 本库已经依赖了下面的库，请注意重复依赖的问题  
