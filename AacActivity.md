@@ -1,5 +1,6 @@
 ![](http://yangchaojiang.cn/img/lifecycle-states.png)
 
+```
 @RequiresPresenter(MainPresenter::class)
 class MainActivity : AacActivity<MainPresenter>() {
     override fun getContentLayoutId(): Int = R.layout.activity_main
@@ -11,3 +12,4 @@ class MainActivity : AacActivity<MainPresenter>() {
     }
     
 }
+```
