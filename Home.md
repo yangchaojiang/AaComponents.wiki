@@ -49,7 +49,10 @@ ViewModel都继承于
 ##重复依赖
 本库已经依赖了下面的库，请注意重复依赖的问题  
 >
-    compile "com.android.support:appcompat-v7:25.3.1"
-    compile 'android.arch.lifecycle:runtime:1.0.0-alpha5'
-    compile 'android.arch.lifecycle:extensions:1.0.0-alpha5'
-    annotationProcessor "android.arch.lifecycle:compiler:1.0.0-alpha5"
+   compile 'android.arch.lifecycle:extensions:1.0.0'
+    annotationProcessor "android.arch.lifecycle:compiler:1.0.0"
+    compile "com.android.support:appcompat-v7:${libSversion}"
+    compile 'com.github.CymChad:BaseRecyclerViewAdapterHelper:2.9.34'
+    compile "com.android.support:recyclerview-v7:${libSversion}"
+    compile 'com.ycjiang:loadviewhelper:1.1.0'
+    compile 'com.ycjiang:center-toolbar:1.0.0'
