@@ -29,7 +29,7 @@ publicclass MainActivity extends AacActivity<MainPresenter>() {
 
 ```
 一旦你填写了你的ActivityLifecycleCallbacksWrapper的class。每个Activity都会并在相应的生命周期回调你的方法。
-在你的ActivityLifecycleCallbacksWrapper中使用onActivityCreated()获取当前Actvity。
+在你的ActivityLifecycleCallbacksWrapper中使用回调方法 来获取当前Actvity。
 示例
 ```
 public class ActivityCallback extends ActivityLifecycleCallbacksWrapper {
