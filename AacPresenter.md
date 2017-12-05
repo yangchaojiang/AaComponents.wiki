@@ -1,1 +1,2 @@
-AacPresenter
+Presenter与View一一对应。负责处理View的逻辑与数据。
+然而Activity本身就负责了很多逻辑事件处理。比如生命周期，页面跳转返回。这里我将生命周期在Presenter里重现了。以解决这个问题。
