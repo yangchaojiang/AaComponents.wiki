@@ -37,13 +37,28 @@ ActvityPresenter都继承于
 [`AacPresenter`]()  
 [`AacDataAPresenter`]()  
 [`AacListPresenter`]()  
+[`AacMultiListAPresenter`]()  
+ 
+支持RX模式
+[`AacRxPresenter`]()  
+[`AacRxDataAPresenter`]()  
+[`AacRxListFPresenter`]()  
+[`AacRxMultiListAPresenter`]()  
 
 
 FragmentPresenter都继承于  
 [`AacFragmentPresenter`]()  
 [`AacDataFPresenter`]()  
 [`AacListFragmentPresenter`]()  
+[`AacListFragmentPresenter`]()  
 
+
+支持RX模式
+[`AacRxFragmentPresenter`]()  
+[`AacRxDataFPresenter`]()  
+[`AacRxListFPresenter`]()  
+[`AacRxMultiListFPresenter`]()  
+ 
 
 ServicePresenter都继承于  
 [`AacServicePresenter`]()  
