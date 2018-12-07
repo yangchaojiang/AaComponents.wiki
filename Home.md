@@ -16,6 +16,9 @@ model — 数据层，在APP启动时初始化所有model，并提供一个处�
 [`AacActivity`](AaComponents/AacModule/src/main/java/com/aac/module/ui/AacActivity.java)  
 [`AacDataActivity`](https://github.com/Jude95/Beam/wiki/BeamBaseActivity)  
 [`AacListActivity`](https://github.com/Jude95/Beam/wiki/BeamList)  
+[`AacListActivity`](https://github.com/Jude95/Beam/wiki/BeamList)  
+[`AacListActivity`](https://github.com/Jude95/Beam/wiki/BeamList)  
+[`AacListActivity`](https://github.com/Jude95/Beam/wiki/BeamList)  
 
   
 
@@ -23,7 +26,8 @@ Fragment都继承于
 [`AacFragment`](AaComponents/AacModule/src/main/java/com/aac/module/ui/AacFragment.java)    
 [`AacDataFragment`](https://github.com/Jude95/Beam/wiki/BeamList)  
 [`AacListFragment`](https://github.com/Jude95/Beam/wiki/BeamData)  
-
+[`AacListFragment`](https://github.com/Jude95/Beam/wiki/BeamData)  
+[`AacListFragment`](https://github.com/Jude95/Beam/wiki/BeamData)  
 中的一个。  
 
 Service都继承于   
